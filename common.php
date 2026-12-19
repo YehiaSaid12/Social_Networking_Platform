@@ -25,7 +25,7 @@ function check_post() {
         exit('Invalid request.');
     }
 }
-// Validate uploaded images before saving them.
+// Validate uploaded images before saving them..
 function upload_image($field) {
     $file = $_FILES[$field] ?? null;
     if (!$file || $file['error'] === UPLOAD_ERR_NO_FILE) return null;
