@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__.'/auth.php';
 require_once __DIR__.'/db.php';
-// Prepare and execute SQL with bound parameters.
+// Prepare and execute SQL with bound parameters
 function query($sql, $args = []) {
     global $pdo;
     $stmt = $pdo->prepare($sql);
